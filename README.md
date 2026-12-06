@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Mistrz Tabliczki
 
-# Run and deploy your AI Studio app
+Trener mnożenia i dzielenia przygotowujący do konkursów matematycznych: zakres do 100 i większy, algorytm powtórek SuperMemo i wizualne podpowiedzi. Siostrzana aplikacja [Mistrza Polskiego](https://github.com/MarGib/mistrz-polskiego).
 
-This contains everything you need to run your app locally.
+A multiplication and division trainer for maths competitions, with SuperMemo-style spaced repetition and visual hints. The app is in Polish.
 
-View your app in AI Studio: https://ai.studio/apps/caec0c13-529c-4b88-aaf6-cd792d3db70e
+**Aplikacja / Live app:** https://margib.github.io/Mistrz-Tabliczki---Konkursowy-trener-mno-enia-i-dzielenia/
 
-## Run Locally
+## Run locally
 
-**Prerequisites:**  Node.js
+Requires Node.js.
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Other scripts: `npm run build`, `npm test`, `npm run check` (types and tests).
+
+## License
+
+MIT
